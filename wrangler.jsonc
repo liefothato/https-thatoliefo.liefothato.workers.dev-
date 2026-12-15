@@ -1,0 +1,9 @@
+
+{
+  "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
+  "name": "thatoliefo",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "."
+  }
+}
